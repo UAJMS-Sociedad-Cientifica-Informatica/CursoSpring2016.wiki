@@ -38,10 +38,10 @@ crear el archivo index.html en la carpeta vistas
 
 En el paquete configuraciones crear las siguientes clases:
 * Webxml extends WebMvcConfigurationSupport
-		 @Configuration
-		 @ComponentScan( {"controladores","servicios"} )
+> @Configuration
+@ComponentScan( {"controladores","servicios"} )
 * Dispacher extends AbstractAnnotationConfigDispatcherServletInitializer
-		implementar los metodos necesarios
+implementar los metodos necesarios
 
 En el paquete controladores crear la clase Principal
 	@Controller
