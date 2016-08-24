@@ -37,19 +37,22 @@ crear las siguientes carpetas en WebContent:
 crear el archivo index.html en la carpeta vistas
 
 En el paquete configuraciones crear las siguientes clases:
-* Webxml extends WebMvcConfigurationSupport
-> @Configuration
-@ComponentScan( {"controladores","servicios"} )
+* Webxml extends WebMvcConfigurationSupport:
+>> @Configuration
+>> @ComponentScan( {"controladores","servicios"} )
 * Dispacher extends AbstractAnnotationConfigDispatcherServletInitializer
 implementar los metodos necesarios
 
-En el paquete controladores crear la clase Principal
-	@Controller
-	@RequestMapping
+En el paquete controladores crear la clase Principal:
+>> @Controller
+>> @RequestMapping
 
 
 Configurar los mapeos de la vista:
-	En la clase Webxml @Bean
-		ViewResolver 			ThymeleafViewResolver
-		SpringTemplateEngine	SpringTemplateEngine
-		TemplateResolver		ServletContextTemplateResolver
+* En la clase Webxml @Bean
+>> ViewResolver 
+>> ThymeleafViewResolver
+>> SpringTemplateEngine
+>> SpringTemplateEngine
+>> TemplateResolver
+>> ServletContextTemplateResolver
