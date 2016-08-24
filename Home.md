@@ -50,11 +50,11 @@ En el paquete controladores crear la clase Principal:
 
 Configurar los mapeos de la vista:
 * En la clase Webxml @Bean
->> ViewResolver 
->> ThymeleafViewResolver
->> SpringTemplateEngine
->> SpringTemplateEngine
->> TemplateResolver
->> ServletContextTemplateResolver
+`ViewResolver` 
+`ThymeleafViewResolver`
+`SpringTemplateEngine`
+`SpringTemplateEngine`
+`TemplateResolver`
+`ServletContextTemplateResolver`
 
 **[Libros de ayuda](https://drive.google.com/open?id=0B_CUZTeGcWwEd3ZXbGFXQkNyVXM)**
