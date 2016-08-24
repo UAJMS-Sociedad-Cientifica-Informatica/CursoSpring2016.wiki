@@ -24,23 +24,23 @@ los mensajes de error
 Crear el proyecto con el nombre Cursospring
 copiar las librerias en la carpeta lib ubicada en WebContent > WEB-INF
 crear los siguientes paquetes en la carpeta src:
-	* controladores
-	* servicios
-	* modelos
-	* configuraciones
+* controladores
+* servicios
+* modelos
+* configuraciones
 crear las siguientes carpetas en WebContent:
-	* vistas
-	* css
-	* js
-	* img
-	* fonts
+* vistas
+* css
+* js
+* img
+* fonts
 crear el archivo index.html en la carpeta vistas
 
 En el paquete configuraciones crear las siguientes clases:
-	* Webxml extends WebMvcConfigurationSupport
+* Webxml extends WebMvcConfigurationSupport
 		 @Configuration
 		 @ComponentScan( {"controladores","servicios"} )
-	* Dispacher extends AbstractAnnotationConfigDispatcherServletInitializer
+* Dispacher extends AbstractAnnotationConfigDispatcherServletInitializer
 		implementar los metodos necesarios
 
 En el paquete controladores crear la clase Principal
