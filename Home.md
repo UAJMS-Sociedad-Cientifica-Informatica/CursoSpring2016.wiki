@@ -38,14 +38,14 @@ crear el archivo index.html en la carpeta vistas
 
 En el paquete configuraciones crear las siguientes clases:
 * Webxml extends WebMvcConfigurationSupport:
->> @Configuration
->> @ComponentScan( {"controladores","servicios"} )
+`@Configuration`
+`@ComponentScan( {"controladores","servicios"} )`
 * Dispacher extends AbstractAnnotationConfigDispatcherServletInitializer
 implementar los metodos necesarios
 
 En el paquete controladores crear la clase Principal:
->> @Controller
->> @RequestMapping
+`@Controller`
+`@RequestMapping`
 
 
 Configurar los mapeos de la vista:
@@ -56,3 +56,5 @@ Configurar los mapeos de la vista:
 >> SpringTemplateEngine
 >> TemplateResolver
 >> ServletContextTemplateResolver
+
+**[Libros de ayuda](https://drive.google.com/open?id=0B_CUZTeGcWwEd3ZXbGFXQkNyVXM)**
